@@ -58,7 +58,7 @@ form.addEventListener('submit', async function(event) {
         let inputs = document.querySelectorAll('input'); //убрать зеленую обводку
         inputs.forEach(input => input.classList.remove('success'))
 
-        let inputsPassword = document.querySelectorAll('input[type="text"]'); //вернуть input.type = 'password'
+        let inputsPassword = document.querySelectorAll('input[class="password"]'); //вернуть input.type = 'password'
         inputsPassword.forEach(input => input.type = 'password')
 
         const eyeIcons = document.querySelectorAll('.eye-icon'); //вернуть иконки глаз в исходное положение
