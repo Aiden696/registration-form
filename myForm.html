@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="./myform.css">
+    </head>
+    <body>
+        <div class="container">
+            <form id="registrationForm" class="form">
+
+                <h2>Создать аккаунт</h2>
+
+                <div class="form-group">
+                    <label for="name">Имя:</label>
+                    <input id="name" type="text" name="name" required>
+                    <span id="nameError" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input id="email" type="email" name="email" required>
+                    <span id="emailError" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <div class="password-input-container">
+                        <input id="password" type="password" name="password" required>
+                        <button type="button" id="togglePassword" class="toggle-password">
+                            <span class="eye-icon">
+                                <img src="./pictures/icons8-closed-eye-80.png" width="30" height="30">
+                            </span>
+                        </button>
+                    </div>
+                    <span id="passwordError" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Подтвердите пароль:</label>
+                    <div class="password-input-container">
+                        <input id="confirmPassword" type="password" name="confirmPassword" required>
+                        <button type="button" id="toggleConfirmPassword" class="toggle-password">
+                            <span class="eye-icon">
+                                <img src="./pictures/icons8-closed-eye-80.png" width="30" height="30">
+                            </span>
+                        </button>
+                    </div>
+                    <span id="confirmPasswordError" class="error-message"></span>
+                </div>
+
+                <button type="submit" class="submit-btn" id="buttonSend">Зарегестрироваться</button>
+
+                <div id="successMessage" class="success-message"></div>
+
+            </form>
+        </div>
+
+        <script src="./myform.js"></script>
+    </body>
+</html>
